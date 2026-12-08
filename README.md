@@ -1,2 +1,2 @@
 # portfolio-website-notes
-Note repository for portfolio website downloads
+Notes repository for [portfolio website](https://lukedederich.org) downloads.
